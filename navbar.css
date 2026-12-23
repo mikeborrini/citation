@@ -1,6 +1,6 @@
 #navbar{
     border: 2px solid #000000;
-    background-color: #2e0202;
+    background-color: #000000;
     max-width: max-content;
     
     position: fixed;
@@ -19,6 +19,6 @@ padding-right: 0.4rem;
  
  
 #navbar a:hover{
-    background: rgba(45, 14, 250, 0.6);
-    color: rgba(67, 47, 193, 0.6);
+    background: rgba(44, 12, 255, 0.6);
+    color: rgba(84, 58, 255, 0.6);
 }

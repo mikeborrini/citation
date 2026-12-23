@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	
+	<style>
+	
+		/* class row pour parent */
+			body { font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+		font-size: 90px;
+		margin: 10rem;
+	color: rgb(203, 215, 255);
+		background-color: rgb(5, 14, 53);}
+		h1{text-indent: -0.55;}
+		.row { display: flex; gap: 7rem; }
+		.row > * { flex: 1; }
+		
+		/* les enfants sont de meme taille */
+	</style>
+</head>
+<body>
+
+    <!-- OMG ITS A NAVBAR!!!! -->
+ 
+    <link rel="stylesheet" href="navbar.css">
+    
+<div id="navbar">
+        <a href="citatioin7.html">prev</a>
+        <a href="index.html">home</a>
+        <a href="citatioin8.html">next</a>
+</div>
+<!--  END OF THE NAVBAR -->
+ 
+
+	<main class="row">
+
+		<div>être</div>
+		<div>ne pas être</div>
+
+	</main>
+	
+</body>
+</html>
